@@ -33,7 +33,7 @@ The Arduino Code could look like this:
 >       Serial.write(packet, 9);
 >     }
  
-Now to see this in the ground station software we need to edit a configuration file that can be found "interpretationFiles"- Folder next to the app. Right now the only way to edit is to change this exact file there with some external program like VIM or the Windows Editor. 
+Now to see this in the ground station software we need to edit a configuration file that can be found "configs"- Folder next to the app. Right now the only way to edit is to change this exact file there with some external program like VIM or the Windows Editor. 
 To make it work with the Arduino we change it to this:
 
 >     {
